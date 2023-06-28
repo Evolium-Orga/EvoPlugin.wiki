@@ -18,4 +18,7 @@
 # Events
 * ## [Custom Events](https://github.com/Evolium-Orga/EvoPlugin/wiki/Custom-Events)
 
+# Economy API
+* ## [Manage Player Economy](https://github.com/Evolium-Orga/EvoPlugin/wiki/Manage-Player-Economy)
+
 
