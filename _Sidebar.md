@@ -1,6 +1,6 @@
 # Overview
 
-* ## [Home](https://github.com/Palmuss/EvoliumRepo/wiki)
+* ## [Home](https://github.com/Evolium-Orga/EvoPlugin/wiki)
 
 # Getting Started
 * ## [Starting with Evolium API](https://github.com/Palmuss/EvoliumRepo/wiki/Starting-with-Evolium-API)
