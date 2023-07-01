@@ -1,6 +1,6 @@
 This page is about using Evolium API in your own plugin, to either let other plugins use your plugin.
 
-Please note, that the examples in this page are only available for EvoPlugin 2.0-SNAPSHOT or higher!
+Please note, that the examples in this page are only available for EvoPlugin 1.0 or higher!
 
 # First steps
 
