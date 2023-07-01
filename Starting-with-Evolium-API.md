@@ -6,7 +6,7 @@ Please note, that the examples in this page are only available for EvoPlugin 2.0
 
 Before you can actually make use of EvoPlugin, you first have to import it into your project.
 
-## Import with Maven
+## Import with Gradle
 
 To import EvoPlugin, simply add the following code to your pom.xml
 ```gradle
