@@ -21,7 +21,7 @@ dependencies {
 }
 ```
 
-You have to replace [VERSION] with the last version avalaible of the EvoPlugin ( Currently 1.0 )
+You have to replace [VERSION] with the last version avalaible of the EvoPlugin ( Currently 1.1 )
 
 ## Access to EvoPlugin
 
