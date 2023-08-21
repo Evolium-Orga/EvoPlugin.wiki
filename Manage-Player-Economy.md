@@ -21,11 +21,11 @@ public class Example extends JavaPlugin {
     private int test(Player player) {
         /*
          * We are accessing to the EvoPlayer instance corresponding to the player: EvoPlayer.getInstanceOf(player)
-         * which stock player specific EvoEconomy instance: getEconomy()
-         * from here you can access to all the function EvoEconomy offer you
+         * from here you can access to all the function EvoPlayer offer you
          * such as getMoney()
          */
-        return EvoPlayer.getInstanceOf(player).getEconomy().getMoney();
+        return EvoPlayer.getInstanceOf(player).getMoney();
+        // Since 1.2 the method have changed from EvoPlayer.getInstanceOf(player).getEconomy().getMoney(); to EvoPlayer.getInstanceOf(player).getMoney();
     }
 }
 
