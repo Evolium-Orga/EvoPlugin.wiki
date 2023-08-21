@@ -21,4 +21,7 @@
 # Economy API
 * ## [Manage Player Economy](https://github.com/Evolium-Orga/EvoPlugin/wiki/Manage-Player-Economy)
 
+# Database
+* ## [Interact with the Database](https://github.com/Evolium-Orga/EvoPlugin/wiki/Interact-with-the-database)
+
 
